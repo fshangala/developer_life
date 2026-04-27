@@ -1,0 +1,44 @@
+[intro]
+Black screen, white text, and a room gone still
+The sun drops out while the cursor waits
+
+[verse]
+At sunset, I dim every window to black
+Terminal hums while the white text talks back
+Soft prompt after prompt
+The keys keep the time
+I trade every click for clean syntax stack
+
+[pre-chorus]
+One small bug says, stay a minute more
+One fix appears, then two more pull me in
+
+[chorus]
+(Sunset, just a minute)
+Let me debug all the code I've written
+(Sunrise, wait a minute)
+Spent all night debugging code I'd written
+
+[verse]
+The IDE breathes in moonlit blue haze
+AI streams soft sparks through my half-sleeping gaze
+No menus to chase
+Just shell lines and trust
+I build small worlds in these hush after-hours
+
+[bridge]
+Some nights I vanish deep in scrolling feed
+Lose names for the hours, just following need
+The birds all start at six
+My window turns to gold
+I blink back home with a file full of peace
+
+[chorus]
+(Sunset, just a minute)
+Let me debug all the code I've written
+(Sunrise, wait a minute)
+Spent all night debugging code I'd written
+
+[outro]
+The sunrise rests pale on the edge of the screen
+One final fix lands, and the room exhales
